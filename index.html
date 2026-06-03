@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legítima - Especialista em Aço Inox</title>
+  <meta name="description" content="Legítima Especialista em Aço Inox — fabricamos soluções sob medida: churrasqueiras, guarda corpo, corrimão, puxadores e muito mais. Qualidade e comprometimento em cada projeto.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Legítima - Especialista em Aço Inox">
+  <meta name="language" content="pt-BR">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Legítima - Especialista em Aço Inox">
+  <meta property="og:description" content="Soluções em aço inox sob medida com qualidade, resistência e sofisticação. Churrasqueiras, guarda corpo, corrimão e muito mais.">
+  <meta property="og:image" content="https://www.legitimainox.com.br/assets/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.legitimainox.com.br">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Legítima - Especialista em Aço Inox">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Legítima - Especialista em Aço Inox">
+  <meta name="twitter:description" content="Soluções em aço inox sob medida com qualidade, resistência e sofisticação.">
+  <meta name="twitter:image" content="https://www.legitimainox.com.br/assets/logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <style>
+    /* ===== RESET & VARIÁVEIS ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary:        #955251;
+      --primary-dark:   #7A3D3C;
+      --primary-darker: #5C2A29;
+      --primary-light:  #B56968;
+      --primary-pale:   #F5ECEB;
+      --accent:         #D4A020;
+      --accent-dark:    #B88819;
+      --white:          #FFFFFF;
+      --off-white:      #FAF6F5;
+      --bg-medium:      #F0E9E8;
+      --text-dark:      #2A1516;
+      --text-medium:    #5A3A39;
+      --text-light:     #8B6060;
+      --border:         #E8D5D4;
+      --shadow-sm:      0 2px 8px rgba(149,82,81,.10);
+      --shadow-md:      0 4px 20px rgba(149,82,81,.16);
+      --shadow-lg:      0 8px 40px rgba(149,82,81,.22);
+      --grad-hero:      linear-gradient(135deg,#1A0C0C 0%,#5C2A29 40%,#955251 100%);
+      --grad-primary:   linear-gradient(135deg,#7A3D3C 0%,#955251 100%);
+      --grad-accent:    linear-gradient(135deg,#B88819 0%,#D4A020 100%);
+      --transition:     all .3s ease;
+      --radius:         12px;
+      --radius-lg:      20px;
+      --header-h:       78px;
+      --font:           'Poppins', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      color: var(--text-dark);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a   { text-decoration: none; color: inherit; }
+    ul  { list-style: none; }
+
+    section[id] { scroll-margin-top: var(--header-h); }
+
+    /* ===== LAYOUT COMUM ===== */
+    section { padding: 96px 24px; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-pale);
+      color: var(--primary-dark);
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: .78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-title span { color: var(--primary); }
+
+    .section-sub {
+      font-size: 1rem;
+      color: var(--text-medium);
+      max-width: 580px;
+      line-height: 1.8;
+    }
+
+    .divider {
+      width: 56px; height: 4px;
+      background: linear-gradient(90deg, var(--primary-dark) 0%, var(--accent) 50%, var(--primary-dark) 100%);
+      background-size: 300% 100%;
+      border-radius: 2px;
+      margin: 14px 0;
+      animation: shimmer-slide 2.5s linear infinite;
+    }
+
+    /* ===== HEADER ===== */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--header-h);
+      background: rgba(10,5,5,.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(149,82,81,.25);
+      z-index: 1000;
+      transition: var(--transition);
+    }
+
+    #header.scrolled {
+      box-shadow: 0 4px 24px rgba(0,0,0,.5);
+      border-bottom-color: rgba(149,82,81,.4);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .logo-img { height: 64px; width: auto; object-fit: contain; }
+
+    .nav { display: flex; align-items: center; gap: 4px; }
+
+    .nav a {
+      padding: 8px 16px;
+      font-size: .9rem;
+      font-weight: 500;
+      color: rgba(255,255,255,.78);
+      border-radius: 8px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav a:hover,
+    .nav a.active { color: var(--accent); background: rgba(149,82,81,.25); }
+
+    .nav .nav-cta {
+      background: var(--grad-primary);
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 25px;
+    }
+
+    .nav .nav-cta:hover {
+      background: var(--primary-darker);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+      color: var(--white) !important;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      border: none;
+      background: none;
+      border-radius: 8px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: rgba(255,255,255,.85);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: var(--header-h);
+      left: 0; right: 0;
+      background: var(--white);
+      border-bottom: 2px solid var(--border);
+      padding: 12px 16px 20px;
+      z-index: 999;
+      box-shadow: var(--shadow-lg);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      padding: 12px 16px;
+      font-size: .95rem;
+      font-weight: 500;
+      color: var(--text-medium);
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .mobile-menu a:hover { background: var(--primary-pale); color: var(--primary); }
+
+    /* ===== HERO ===== */
+    #inicio {
+      padding: 0;
+      min-height: 100vh;
+      background-color: #000;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Imagem em preto e branco no pseudo-elemento */
+    #inicio::before {
+      content: '';
+      position: absolute; inset: 0; z-index: 0;
+      background-image:
+        radial-gradient(ellipse at center, rgba(0,0,0,.15) 0%, rgba(0,0,0,.68) 100%),
+        url('https://images.unsplash.com/photo-1745448797901-2a4c9d9af1c1?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+      filter: grayscale(100%) contrast(1.08);
+    }
+
+    .hero-lines {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(255,255,255,.015) 3px,rgba(255,255,255,.015) 4px);
+      pointer-events: none;
+    }
+
+    /* Cor quente aplicada apenas sobre a luz da solda via overlay */
+    .hero-glow {
+      position: absolute; inset: 0; z-index: 2;
+      background: radial-gradient(
+        ellipse 58% 52% at 54% 50%,
+        rgba(255, 128, 12, .90) 0%,
+        rgba(240,  88,  8, .60) 26%,
+        rgba(200,  58,  4, .28) 52%,
+        transparent 74%
+      );
+      mix-blend-mode: overlay;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: calc(var(--header-h) + 48px) 56px 56px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      width: 100%;
+      position: relative;
+      z-index: 3;
+      background: rgba(0,0,0,.52);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-content { color: var(--white); }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.35);
+      color: var(--white);
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: .76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 18px;
+      color: var(--white);
+    }
+
+    h1 .gold { color: var(--white); display: block; }
+
+    .hero-desc {
+      font-size: clamp(.95rem, 1.8vw, 1.15rem);
+      color: rgba(255,255,255,.82);
+      line-height: 1.85;
+      margin-bottom: 40px;
+      max-width: 500px;
+    }
+
+    .btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: 30px;
+      font-size: .9rem;
+      font-weight: 600;
+      font-family: var(--font);
+      cursor: pointer;
+      transition: var(--transition);
+      border: 2px solid transparent;
+    }
+
+    .btn-wa {
+      background: #25D366;
+      color: var(--white);
+      border-color: #25D366;
+    }
+
+    .btn-wa:hover {
+      background: #1da853;
+      border-color: #1da853;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37,211,102,.38);
+      color: var(--white);
+    }
+
+    .btn-ghost {
+      background: rgba(255,255,255,.1);
+      color: var(--white);
+      border-color: rgba(255,255,255,.48);
+    }
+
+    .btn-ghost:hover {
+      background: var(--white);
+      color: var(--primary-dark);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--grad-primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-darker);
+      border-color: var(--primary-darker);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      color: var(--white);
+    }
+
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .logo-wrap {
+      position: relative;
+      display: inline-block;
+    }
+
+    .logo-halo {
+      position: absolute; inset: -24px;
+      background: radial-gradient(circle, rgba(255,255,255,.08) 0%, transparent 68%);
+      border-radius: 50%;
+    }
+
+    .hero-logo {
+      width: 360px; height: auto;
+      position: relative; z-index: 1;
+      filter: drop-shadow(0 12px 48px rgba(255,255,255,.18));
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 14px;
+      width: 100%;
+    }
+
+    .stat {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius);
+      padding: 20px 12px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+
+    .stat-n {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--white);
+      display: block;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .stat-l {
+      font-size: .72rem;
+      color: rgba(255,255,255,.68);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    /* ===== SOBRE ===== */
+    #sobre {
+      background-color: var(--off-white);
+      background-image:
+        linear-gradient(rgba(250,246,245,.88), rgba(250,246,245,.88)),
+        url('assets/bg-sobre.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .sobre-text {
+      font-size: 1rem;
+      color: var(--text-medium);
+      line-height: 1.9;
+      margin-bottom: 14px;
+    }
+
+    .sobre-quote {
+      background: rgba(255,255,255,.96);
+      border-left: 4px solid var(--primary);
+      padding: 18px 22px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 22px 0;
+    }
+
+    .sobre-quote p {
+      font-size: .97rem;
+      color: var(--primary-dark);
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    .cards-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .info-card {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      transition: var(--transition);
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary-light);
+    }
+
+    .card-icon {
+      width: 48px; height: 48px;
+      background: var(--grad-primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .info-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .info-card p {
+      font-size: .88rem;
+      color: var(--text-medium);
+      line-height: 1.7;
+    }
+
+    /* ===== MVV ===== */
+    #mvv {
+      background-color: #1A0C0C;
+      background-image:
+        linear-gradient(135deg,rgba(26,12,12,.80) 0%,rgba(92,42,41,.76) 42%,rgba(149,82,81,.70) 100%),
+        url('assets/bg-mvv.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #mvv::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: repeating-linear-gradient(45deg,transparent,transparent 32px,rgba(255,255,255,.018) 32px,rgba(255,255,255,.018) 33px);
+      pointer-events: none;
+    }
+
+    .mvv-head {
+      text-align: center;
+      margin-bottom: 56px;
+      position: relative; z-index: 1;
+    }
+
+    .mvv-head .section-badge {
+      background: rgba(212,160,32,.14);
+      color: var(--accent);
+      border: 1px solid rgba(212,160,32,.3);
+    }
+
+    .mvv-head .section-title { color: var(--white); }
+    .mvv-head .section-title span { color: var(--accent); }
+    .mvv-head .divider { background: var(--grad-accent); margin: 14px auto; }
+    .mvv-head .section-sub { color: rgba(255,255,255,.72); margin: 0 auto; }
+
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 24px;
+      position: relative; z-index: 1;
+    }
+
+    .mvv-card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-lg);
+      padding: 38px 28px;
+      backdrop-filter: blur(8px);
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .mvv-card:hover {
+      background: rgba(255,255,255,.12);
+      transform: translateY(-6px);
+      border-color: rgba(212,160,32,.38);
+    }
+
+    .mvv-ico {
+      width: 68px; height: 68px;
+      background: var(--grad-accent);
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.6rem;
+      margin: 0 auto 22px;
+    }
+
+    .mvv-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    .mvv-card p {
+      font-size: .93rem;
+      color: rgba(255,255,255,.76);
+      line-height: 1.8;
+    }
+
+    /* ===== PRODUTOS ===== */
+    #produtos {
+      background-color: var(--white);
+      background-image:
+        linear-gradient(rgba(255,255,255,.89), rgba(255,255,255,.89)),
+        url('assets/bg-produtos.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .sec-head {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .sec-head .divider { margin: 14px auto; }
+    .sec-head .section-sub { margin: 0 auto; }
+
+    .produtos-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 18px;
+    }
+
+    .prod-card {
+      background: rgba(250,246,245,.95);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 18px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .prod-card:hover {
+      background: rgba(255,255,255,.99);
+      border-color: var(--primary-light);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .prod-card:hover .prod-ico {
+      background: var(--grad-primary);
+      color: var(--white);
+    }
+
+    .prod-ico {
+      width: 58px; height: 58px;
+      background: var(--primary-pale);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin: 0 auto 14px;
+      transition: var(--transition);
+    }
+
+    .prod-card h3 {
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.4;
+    }
+
+    .prod-note {
+      text-align: center;
+      margin-top: 36px;
+      padding: 18px 20px;
+      background: var(--primary-pale);
+      border-radius: var(--radius);
+      color: var(--primary-dark);
+      font-size: .9rem;
+      font-weight: 500;
+    }
+
+    .prod-note i { color: var(--accent); margin-right: 6px; }
+
+    /* ===== SERVIÇOS ===== */
+    #servicos {
+      background-color: var(--off-white);
+      background-image:
+        linear-gradient(rgba(250,246,245,.87), rgba(250,246,245,.87)),
+        url('assets/bg-servicos.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .serv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .serv-card {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 22px;
+      align-items: flex-start;
+      transition: var(--transition);
+      margin-top: 32px;
+    }
+
+    .serv-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary-light);
+    }
+
+    .serv-ico {
+      width: 62px; height: 62px;
+      background: var(--grad-primary);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .serv-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .serv-card p {
+      font-size: .93rem;
+      color: var(--text-medium);
+      line-height: 1.75;
+    }
+
+    .why-box {
+      background: var(--grad-primary);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      color: var(--white);
+    }
+
+    .why-box h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+      color: var(--accent);
+    }
+
+    .why-list { display: flex; flex-direction: column; gap: 14px; }
+
+    .why-item { display: flex; align-items: flex-start; gap: 12px; }
+
+    .why-item i {
+      color: var(--accent);
+      margin-top: 4px;
+      font-size: .88rem;
+      flex-shrink: 0;
+    }
+
+    .why-item span {
+      font-size: .93rem;
+      color: rgba(255,255,255,.84);
+      line-height: 1.6;
+    }
+
+    /* ===== CONTATO ===== */
+    #contato {
+      background-color: var(--white);
+      background-image:
+        linear-gradient(rgba(255,255,255,.89), rgba(255,255,255,.89)),
+        url('assets/bg-contato.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .contato-cards { display: flex; flex-direction: column; gap: 14px; }
+
+    .c-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: rgba(250,246,245,.96);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      transition: var(--transition);
+    }
+
+    .c-card:hover {
+      border-color: var(--primary-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .c-ico {
+      width: 46px; height: 46px;
+      background: var(--grad-primary);
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .c-detail h3 {
+      font-size: .75rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 3px;
+    }
+
+    .c-detail p,
+    .c-detail a {
+      font-size: .93rem;
+      color: var(--text-dark);
+      font-weight: 500;
+      line-height: 1.5;
+      transition: var(--transition);
+    }
+
+    .c-detail a:hover { color: var(--primary); }
+
+    .insta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: 22px;
+      font-size: .86rem;
+      font-weight: 600;
+      background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+      color: var(--white);
+      transition: var(--transition);
+      margin-top: 4px;
+    }
+
+    .insta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(220,39,67,.3);
+      color: var(--white);
+    }
+
+    .map-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 430px;
+      display: block;
+      border: none;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--text-dark);
+      color: rgba(255,255,255,.7);
+      padding: 64px 24px 28px;
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-logo {
+      height: 58px; width: auto;
+      margin-bottom: 14px;
+    }
+
+    .footer-brand p {
+      font-size: .88rem;
+      line-height: 1.8;
+      color: rgba(255,255,255,.56);
+      max-width: 300px;
+      margin-bottom: 20px;
+    }
+
+    .footer-socials { display: flex; gap: 10px; }
+
+    .f-soc {
+      width: 38px; height: 38px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,.68);
+      font-size: .95rem;
+      transition: var(--transition);
+    }
+
+    .f-soc:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .f-col h4 {
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+
+    .f-col ul { display: flex; flex-direction: column; gap: 9px; }
+
+    .f-col ul li a {
+      font-size: .86rem;
+      color: rgba(255,255,255,.56);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .f-col ul li a::before {
+      content: '';
+      width: 4px; height: 4px;
+      background: var(--primary);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .f-col ul li a:hover { color: var(--accent); transform: translateX(4px); }
+
+    .f-contacts { display: flex; flex-direction: column; gap: 12px; }
+
+    .f-ci {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .85rem;
+      color: rgba(255,255,255,.56);
+    }
+
+    .f-ci i { color: var(--primary-light); font-size: .88rem; margin-top: 2px; flex-shrink: 0; }
+
+    .footer-hr {
+      max-width: 1200px;
+      margin: 0 auto;
+      border: none;
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 20px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .footer-bottom p { font-size: .8rem; color: rgba(255,255,255,.38); }
+
+    /* ===== WHATSAPP FLOAT ===== */
+    .wa-float {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 900;
+    }
+
+    .wa-float a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px; height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      color: var(--white);
+      font-size: 1.55rem;
+      box-shadow: 0 4px 18px rgba(37,211,102,.38);
+      transition: background .3s ease, box-shadow .3s ease;
+    }
+
+    .wa-float a:hover {
+      background: #1da853;
+      box-shadow: 0 6px 24px rgba(37,211,102,.52);
+      color: var(--white);
+    }
+
+    /* ===== ANIMAÇÕES ===== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    .fade-up.d1 { transition-delay: .1s; }
+    .fade-up.d2 { transition-delay: .2s; }
+    .fade-up.d3 { transition-delay: .3s; }
+
+    .fade-up.vis { opacity: 1; transform: translateY(0); }
+
+    /* ===== EFEITOS DINÂMICOS ===== */
+
+    /* Barra de progresso de scroll */
+    #scroll-progress {
+      position: fixed;
+      top: var(--header-h);
+      left: 0; width: 0%; height: 3px;
+      background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary));
+      background-size: 200% 100%;
+      z-index: 1001;
+      animation: progress-shimmer 2.5s linear infinite;
+      pointer-events: none;
+      transition: width .1s linear;
+    }
+
+    @keyframes progress-shimmer {
+      0%   { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Float suave da logo */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-14px); }
+    }
+
+    /* Shimmer nos divisores */
+    @keyframes shimmer-slide {
+      0%   { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+
+    /* Brilho passante nos cards */
+    @keyframes shine {
+      0%   { left: -80%; }
+      100% { left: 160%; }
+    }
+
+    /* Perspectiva 3D para grid de produtos */
+    .produtos-grid { perspective: 1200px; }
+
+    /* Shine nos cards */
+    .prod-card  { position: relative; overflow: hidden; }
+    .mvv-card   { position: relative; overflow: hidden; }
+    .info-card  { position: relative; overflow: hidden; }
+
+    .prod-card::after,
+    .mvv-card::after,
+    .info-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -80%;
+      width: 45%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent);
+      transform: skewX(-18deg);
+      pointer-events: none;
+    }
+
+    .prod-card:hover::after  { animation: shine .55s ease forwards; }
+    .mvv-card:hover::after   { animation: shine .55s ease forwards; }
+    .info-card:hover::after  { animation: shine .55s ease forwards; }
+
+    /* ===== RESPONSIVO ===== */
+
+    /* ── Tablets grandes (≤ 1200px) ── */
+    @media (max-width: 1200px) {
+      .hero-inner   { gap: 48px; padding: calc(var(--header-h) + 48px) 40px 48px; }
+      .hero-logo    { width: 300px; }
+      .sobre-grid   { gap: 48px; }
+      .contato-grid { grid-template-columns: 1fr 1.3fr; gap: 40px; }
+    }
+
+    /* ── Tablets (≤ 1024px) ── */
+    @media (max-width: 1024px) {
+      .hero-inner    { gap: 36px; padding: calc(var(--header-h) + 36px) 32px 40px; }
+      .hero-logo     { width: 260px; }
+      .produtos-grid { grid-template-columns: repeat(3,1fr); }
+      .footer-grid   { grid-template-columns: 1fr 1fr; }
+      .mvv-grid      { gap: 18px; }
+      .serv-grid     { gap: 28px; }
+      .contato-grid  { grid-template-columns: 1fr 1.2fr; gap: 32px; }
+    }
+
+    /* ── Mobile landscape / tablet pequeno (≤ 768px) ── */
+    @media (max-width: 768px) {
+      :root { --header-h: 64px; }
+
+      section     { padding: 64px 16px; }
+      .logo-img   { height: 50px; }
+      .nav        { display: none; }
+      .hamburger  { display: flex; }
+
+      /* iOS Safari: desabilita background-attachment fixed */
+      #sobre, #produtos, #servicos, #contato { background-attachment: scroll; }
+
+      /* — Hero — */
+      #inicio { align-items: flex-start; }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: calc(var(--header-h) + 24px) 22px 32px;
+        gap: 28px;
+        border-radius: 0;
+        max-width: 100%;
+        margin: 0;
+      }
+
+      .hero-desc   { margin: 0 auto 32px; }
+      .btns        { justify-content: center; flex-wrap: wrap; }
+      .hero-visual { order: -1; }
+      .hero-logo   { width: 220px; }
+
+      .stats  { grid-template-columns: repeat(3,1fr); gap: 10px; }
+      .stat   { padding: 14px 8px; }
+      .stat-n { font-size: 1.5rem; }
+      .stat-l { font-size: .62rem; }
+
+      /* — Sobre — */
+      .sobre-grid { grid-template-columns: 1fr; gap: 28px; }
+
+      /* — MVV — */
+      .mvv-grid { grid-template-columns: 1fr; gap: 14px; }
+      .mvv-card { padding: 28px 22px; }
+
+      /* — Produtos — */
+      .produtos-grid { grid-template-columns: repeat(2,1fr); gap: 12px; }
+      .prod-card     { padding: 20px 14px; }
+
+      /* — Serviços — */
+      .serv-grid  { grid-template-columns: 1fr; }
+      .serv-card  { margin-top: 20px; }
+      .why-box    { padding: 28px 22px; }
+
+      /* — Contato — */
+      .contato-grid    { grid-template-columns: 1fr; gap: 28px; }
+      .map-wrap iframe { height: 290px; }
+
+      /* — Footer — */
+      .footer-grid   { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom { flex-direction: column; text-align: center; gap: 8px; }
+      footer         { padding: 48px 16px 20px; }
+    }
+
+    /* ── Mobile portrait (≤ 480px) ── */
+    @media (max-width: 480px) {
+      :root { --header-h: 60px; }
+
+      section   { padding: 52px 14px; }
+      .logo-img { height: 44px; }
+
+      .hero-inner {
+        padding: calc(var(--header-h) + 18px) 16px 26px;
+        gap: 22px;
+      }
+
+      h1         { font-size: 1.85rem; }
+      .hero-logo { width: 180px; }
+
+      .stats  { gap: 8px; }
+      .stat   { padding: 12px 6px; }
+      .stat-n { font-size: 1.3rem; }
+      .stat-l { font-size: .58rem; letter-spacing: 0; }
+
+      .btn { padding: 12px 20px; font-size: .85rem; }
+
+      .produtos-grid { grid-template-columns: repeat(2,1fr); gap: 10px; }
+      .prod-card     { padding: 18px 12px; }
+      .prod-ico      { width: 48px; height: 48px; font-size: 1.1rem; }
+      .prod-card h3  { font-size: .8rem; }
+
+      .mvv-ico  { width: 56px; height: 56px; font-size: 1.3rem; }
+      .mvv-card { padding: 24px 18px; }
+
+      .serv-card { flex-direction: column; gap: 14px; }
+      .serv-ico  { width: 52px; height: 52px; font-size: 1.3rem; }
+
+      .c-card        { padding: 14px 16px; gap: 12px; }
+      .c-ico         { width: 40px; height: 40px; font-size: .9rem; border-radius: 10px; }
+      .map-wrap iframe { height: 260px; }
+
+      .info-card { flex-direction: column; gap: 12px; }
+
+      footer        { padding: 36px 14px 16px; }
+      .footer-logo  { height: 48px; }
+    }
+
+    /* ── Telas muito pequenas (≤ 360px) ── */
+    @media (max-width: 360px) {
+      .hero-logo { width: 150px; }
+      .hero-inner { padding: calc(var(--header-h) + 14px) 12px 22px; }
+      .stats { grid-template-columns: repeat(3,1fr); gap: 6px; }
+      .stat-n { font-size: 1.15rem; }
+      .produtos-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .btn { padding: 10px 16px; font-size: .82rem; gap: 7px; }
+      .wa-float { bottom: 16px; right: 16px; }
+      .wa-float a { width: 48px; height: 48px; font-size: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ===== HEADER ===== -->
+<header id="header" role="banner">
+  <div class="header-inner">
+    <a href="#inicio" class="logo-link" aria-label="Legítima - Especialista em Aço Inox">
+      <img src="assets/logo.png" alt="Logo Legítima Especialista em Aço Inox" class="logo-img">
+    </a>
+
+    <nav class="nav" role="navigation" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Menu mobile">
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Sobre nós</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" aria-label="Início">
+    <div class="hero-lines" aria-hidden="true"></div>
+    <div class="hero-glow"  aria-hidden="true"></div>
+    <div class="hero-inner">
+
+      <div class="hero-content">
+        <span class="hero-badge">
+          <i class="fas fa-star" aria-hidden="true"></i>
+          Desde 2021 — qualidade e comprometimento
+        </span>
+
+        <h1>
+          Legítima
+          <span class="gold">Especialista em Aço Inox</span>
+        </h1>
+
+        <p class="hero-desc">
+          Transformamos aço inox em soluções elegantes e duráveis, fabricadas sob medida para superar suas expectativas em cada detalhe.
+        </p>
+
+        <div class="btns">
+          <a href="https://wa.me/553438253093"
+             class="btn btn-wa"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Fale conosco pelo WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Fale conosco
+          </a>
+          <a href="#sobre" class="btn btn-ghost">
+            <i class="fas fa-arrow-down" aria-hidden="true"></i>
+            Saiba mais
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="logo-wrap">
+          <div class="logo-halo" aria-hidden="true"></div>
+          <img src="assets/logo.png"
+               alt="Legítima - Especialista em Aço Inox"
+               class="hero-logo">
+        </div>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem">
+            <span class="stat-n">4+</span>
+            <span class="stat-l">Anos de experiência</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat-n">18+</span>
+            <span class="stat-l">Produtos fabricados</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat-n">100%</span>
+            <span class="stat-l">Sob medida</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" aria-labelledby="sobre-title">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <div class="fade-up">
+          <span class="section-badge">
+            <i class="fas fa-building" aria-hidden="true"></i>
+            Nossa história
+          </span>
+          <h2 class="section-title" id="sobre-title">
+            Sobre a <span>Legítima</span>
+          </h2>
+          <div class="divider" aria-hidden="true"></div>
+
+          <p class="sobre-text">
+            A Legítima Especialista em Aço Inox surgiu em 19 de maio de 2021, com o propósito de oferecer soluções em aço inox de alta qualidade, unindo resistência, sofisticação e excelência em cada projeto.
+          </p>
+
+          <div class="sobre-quote">
+            <p>"Nascemos com o objetivo de atender clientes com compromisso, confiança e acabamento diferenciado, buscando sempre inovação e satisfação em cada serviço realizado."</p>
+          </div>
+
+          <p class="sobre-text">
+            Atuamos no mercado de fabricação e soluções em aço inox — um segmento que cresce cada vez mais pela durabilidade, resistência e sofisticação. Atendemos diferentes setores com excelência e compromisso em cada projeto.
+          </p>
+        </div>
+
+        <div class="cards-col fade-up d1">
+          <div class="info-card">
+            <div class="card-icon" aria-hidden="true"><i class="fas fa-medal"></i></div>
+            <div>
+              <h3>Qualidade garantida</h3>
+              <p>Cada peça é fabricada com rigoroso controle de qualidade, utilizando materiais de primeira linha para durabilidade e perfeição no acabamento.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="card-icon" aria-hidden="true"><i class="fas fa-ruler-combined"></i></div>
+            <div>
+              <h3>Fabricação sob medida</h3>
+              <p>Desenvolvemos e fabricamos todos os nossos produtos de acordo com as necessidades e especificações de cada cliente.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="card-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+            <div>
+              <h3>Atendimento diferenciado</h3>
+              <p>Nosso compromisso vai além da venda. Acompanhamos todo o processo para garantir que o resultado final supere suas expectativas.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MVV ===== -->
+  <section id="mvv" aria-labelledby="mvv-title">
+    <div class="container">
+      <div class="mvv-head fade-up">
+        <span class="section-badge">
+          <i class="fas fa-compass" aria-hidden="true"></i>
+          Nossa essência
+        </span>
+        <h2 class="section-title" id="mvv-title">
+          Missão, visão e <span>valores</span>
+        </h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-sub">Os pilares que guiam nosso trabalho e nosso relacionamento com cada cliente.</p>
+      </div>
+
+      <div class="mvv-grid">
+        <div class="mvv-card fade-up">
+          <div class="mvv-ico" aria-hidden="true"><i class="fas fa-bullseye"></i></div>
+          <h3>Missão</h3>
+          <p>Oferecer soluções em aço inox com qualidade, compromisso e excelência, garantindo satisfação e confiança em cada projeto realizado.</p>
+        </div>
+        <div class="mvv-card fade-up d1">
+          <div class="mvv-ico" aria-hidden="true"><i class="fas fa-eye"></i></div>
+          <h3>Visão</h3>
+          <p>Ser referência no mercado de aço inox, reconhecida pela qualidade, inovação e atendimento diferenciado em cada projeto entregue.</p>
+        </div>
+        <div class="mvv-card fade-up d2">
+          <div class="mvv-ico" aria-hidden="true"><i class="fas fa-gem"></i></div>
+          <h3>Valores</h3>
+          <p>Compromisso, transparência, qualidade, respeito aos clientes, responsabilidade e dedicação em cada detalhe de cada serviço prestado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUTOS ===== -->
+  <section id="produtos" aria-labelledby="produtos-title">
+    <div class="container">
+      <div class="sec-head fade-up">
+        <span class="section-badge">
+          <i class="fas fa-cubes" aria-hidden="true"></i>
+          O que fabricamos
+        </span>
+        <h2 class="section-title" id="produtos-title">
+          Nossos <span>produtos</span>
+        </h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-sub">Desenvolvemos e fabricamos sob medida uma ampla linha de produtos em aço inox com qualidade e precisão.</p>
+      </div>
+
+      <div class="produtos-grid" role="list">
+        <div class="prod-card fade-up" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-fire"></i></div>
+          <h3>Churrasqueiras elétricas e manuais</h3>
+        </div>
+        <div class="prod-card fade-up d1" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-fan"></i></div>
+          <h3>Coifas</h3>
+        </div>
+        <div class="prod-card fade-up d2" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-shield"></i></div>
+          <h3>Guarda corpo</h3>
+        </div>
+        <div class="prod-card fade-up d3" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-grip-lines"></i></div>
+          <h3>Corrimão</h3>
+        </div>
+        <div class="prod-card fade-up" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-hand-pointer"></i></div>
+          <h3>Puxadores</h3>
+        </div>
+        <div class="prod-card fade-up d1" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-hand"></i></div>
+          <h3>Apoio de mão</h3>
+        </div>
+        <div class="prod-card fade-up d2" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-rotate"></i></div>
+          <h3>Pivô para portas basculantes</h3>
+        </div>
+        <div class="prod-card fade-up d3" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-chair"></i></div>
+          <h3>Mesas, cadeiras e bancos</h3>
+        </div>
+        <div class="prod-card fade-up" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-droplet"></i></div>
+          <h3>Cascatas</h3>
+        </div>
+        <div class="prod-card fade-up d1" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-stairs"></i></div>
+          <h3>Escadas</h3>
+        </div>
+        <div class="prod-card fade-up d2" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-water"></i></div>
+          <h3>Suporte para deck de piscina</h3>
+        </div>
+        <div class="prod-card fade-up d3" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-circle-minus"></i></div>
+          <h3>Ralo linear ou oculto</h3>
+        </div>
+        <div class="prod-card fade-up" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+          <h3>Caixa de correio</h3>
+        </div>
+        <div class="prod-card fade-up d1" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-hashtag"></i></div>
+          <h3>Números em aço inox</h3>
+        </div>
+        <div class="prod-card fade-up d2" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-ruler-horizontal"></i></div>
+          <h3>Varal</h3>
+        </div>
+        <div class="prod-card fade-up d3" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-shirt"></i></div>
+          <h3>Araras</h3>
+        </div>
+        <div class="prod-card fade-up" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-fire-flame-curved"></i></div>
+          <h3>Lareiras</h3>
+        </div>
+        <div class="prod-card fade-up d1" role="listitem">
+          <div class="prod-ico" aria-hidden="true"><i class="fas fa-trash-can"></i></div>
+          <h3>Lixeiras</h3>
+        </div>
+      </div>
+
+      <p class="prod-note fade-up">
+        <i class="fas fa-info-circle" aria-hidden="true"></i>
+        Todos os nossos produtos são fabricados sob medida. Solicite um orçamento personalizado!
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section id="servicos" aria-labelledby="servicos-title">
+    <div class="container">
+      <div class="serv-grid">
+
+        <div class="fade-up">
+          <span class="section-badge">
+            <i class="fas fa-tools" aria-hidden="true"></i>
+            O que oferecemos
+          </span>
+          <h2 class="section-title" id="servicos-title">
+            Nossos <span>serviços</span>
+          </h2>
+          <div class="divider" aria-hidden="true"></div>
+          <p class="section-sub">Além da fabricação, oferecemos serviços especializados para manter seus equipamentos em perfeito estado.</p>
+
+          <div class="serv-card">
+            <div class="serv-ico" aria-hidden="true"><i class="fas fa-wrench"></i></div>
+            <div>
+              <h3>Manutenção e usinagem de peças</h3>
+              <p>Serviço especializado de manutenção preventiva e corretiva, além de usinagem de peças em aço inox para garantir o máximo desempenho e vida útil dos seus equipamentos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-box fade-up d1">
+          <h3>
+            <i class="fas fa-star" style="margin-right:10px" aria-hidden="true"></i>
+            Por que escolher a Legítima?
+          </h3>
+          <ul class="why-list">
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Fabricação 100% sob medida para atender suas necessidades específicas</span>
+            </li>
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Equipe especializada com anos de experiência em aço inox</span>
+            </li>
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Materiais de alta qualidade com acabamento diferenciado</span>
+            </li>
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Atendimento personalizado e comprometido em cada etapa</span>
+            </li>
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Pontualidade e transparência do início ao fim do projeto</span>
+            </li>
+            <li class="why-item">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Melhor relação custo-benefício com preços competitivos</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" aria-labelledby="contato-title">
+    <div class="container">
+      <div class="contato-grid">
+
+        <div class="fade-up">
+          <span class="section-badge">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            Fale conosco
+          </span>
+          <h2 class="section-title" id="contato-title">
+            Entre em <span>contato</span>
+          </h2>
+          <div class="divider" aria-hidden="true"></div>
+
+          <div class="contato-cards">
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fas fa-phone-alt"></i></div>
+              <div class="c-detail">
+                <h3>Telefone</h3>
+                <a href="tel:+553438253093">(34) 3825-3093</a>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fab fa-whatsapp"></i></div>
+              <div class="c-detail">
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/553438253093" target="_blank" rel="noopener noreferrer">(34) 3825-3093</a>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div class="c-detail">
+                <h3>E-mail</h3>
+                <a href="mailto:legitimainox@gmail.com">legitimainox@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="c-detail">
+                <h3>Endereço</h3>
+                <p>Av. Otaviana Alves de Souza, Nº 435<br>Alto Limoeiro</p>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fas fa-clock"></i></div>
+              <div class="c-detail">
+                <h3>Horário de funcionamento</h3>
+                <p>Segunda a quinta: 7h30 às 17h30<br>Sexta: 7h30 às 16h30</p>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <div class="c-ico" aria-hidden="true"><i class="fab fa-instagram"></i></div>
+              <div class="c-detail">
+                <h3>Instagram</h3>
+                <a href="https://www.instagram.com/legitimainox"
+                   class="insta-btn"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Seguir @legitimainox no Instagram">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                  @legitimainox
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="map-wrap fade-up d1">
+          <iframe
+            src="https://maps.google.com/maps?q=Av.+Otaviana+Alves+de+Souza,+435,+Alto+Limoeiro&output=embed&z=15"
+            title="Localização da Legítima Especialista em Aço Inox"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Mapa de localização">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Logo Legítima Especialista em Aço Inox" class="footer-logo">
+      <p>Fabricação e soluções em aço inox sob medida com qualidade, compromisso e excelência em cada projeto realizado.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/legitimainox" target="_blank" rel="noopener noreferrer" class="f-soc" aria-label="Instagram da Legítima">
+          <i class="fab fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/553438253093" target="_blank" rel="noopener noreferrer" class="f-soc" aria-label="WhatsApp da Legítima">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:legitimainox@gmail.com" class="f-soc" aria-label="E-mail da Legítima">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="f-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Contato</h4>
+      <div class="f-contacts">
+        <div class="f-ci">
+          <i class="fas fa-phone-alt" aria-hidden="true"></i>
+          <span>(34) 3825-3093</span>
+        </div>
+        <div class="f-ci">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <span>legitimainox@gmail.com</span>
+        </div>
+        <div class="f-ci">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          <span>Av. Otaviana Alves de Souza, Nº 435, Alto Limoeiro</span>
+        </div>
+        <div class="f-ci">
+          <i class="fas fa-clock" aria-hidden="true"></i>
+          <span>Seg–Qui: 7h30–17h30 | Sex: 7h30–16h30</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="footer-hr">
+
+  <div class="footer-bottom">
+    <p>© 2026 Legítima - Especialista em Aço Inox. Todos os direitos reservados.</p>
+    <p>CNPJ: 42.000.645/0001-74</p>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLUTUANTE ===== -->
+<div class="wa-float" role="complementary" aria-label="Contato pelo WhatsApp">
+  <a href="https://wa.me/553438253093"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco pelo WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<div id="root"></div>
+<!-- Rodapé MonteSite - Atualização Automática -->
+<div id="montesite-footer-badge"></div>
+<script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+<script>
+  /* Header scroll */
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  /* Hamburger */
+  const ham = document.getElementById('hamburger');
+  const mob = document.getElementById('mobile-menu');
+
+  ham.addEventListener('click', () => {
+    const open = mob.classList.toggle('open');
+    ham.classList.toggle('open', open);
+    ham.setAttribute('aria-expanded', String(open));
+  });
+
+  mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mob.classList.remove('open');
+    ham.classList.remove('open');
+    ham.setAttribute('aria-expanded', 'false');
+  }));
+
+  /* Active nav on scroll */
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav a');
+
+  const navObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const id = e.target.id;
+        navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+
+  sections.forEach(s => navObs.observe(s));
+
+  /* Fade-up animations */
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const fadeObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('vis');
+        fadeObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  fadeEls.forEach(el => fadeObs.observe(el));
+
+  /* ===== BARRA DE PROGRESSO ===== */
+  const progressBar = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', () => {
+    const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+    progressBar.style.width = pct + '%';
+  }, { passive: true });
+
+  /* ===== CONTADOR ANIMADO DAS ESTATÍSTICAS ===== */
+  function countUp(el) {
+    const raw   = el.textContent.trim();
+    const num   = parseInt(raw);
+    const suffix = raw.replace(/[0-9]/g, '');
+    const dur   = 1800;
+    const t0    = performance.now();
+    (function step(now) {
+      const p = Math.min((now - t0) / dur, 1);
+      const e = 1 - Math.pow(1 - p, 3);          /* ease-out cubic */
+      el.textContent = Math.floor(e * num) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+
+  const cntObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { countUp(e.target); cntObs.unobserve(e.target); }
+    });
+  }, { threshold: 0.8 });
+  document.querySelectorAll('.stat-n').forEach(el => cntObs.observe(el));
+
+  /* ===== TILT 3D NOS CARDS DE PRODUTO ===== */
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.prod-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width  - 0.5) * 14;
+        const y = ((e.clientY - r.top)  / r.height - 0.5) * 14;
+        card.style.transform = `perspective(600px) translateY(-6px) rotateX(${-y}deg) rotateY(${x}deg)`;
+        card.style.transition = 'transform .08s ease';
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+        card.style.transition = '';
+      });
+    });
+  }
+
+  /* ===== PARALAXE NAS SEÇÕES ===== */
+  const parSecs = document.querySelectorAll('#sobre, #produtos, #servicos, #contato');
+  window.addEventListener('scroll', () => {
+    parSecs.forEach(sec => {
+      const offset = sec.getBoundingClientRect().top * 0.10;
+      sec.style.backgroundPositionY = `calc(center + ${offset}px)`;
+    });
+  }, { passive: true });
+
+</script>
+
+</body>
+</html>
